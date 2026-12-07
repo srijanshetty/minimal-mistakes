@@ -1306,7 +1306,7 @@ __metadata:
     markdown-it-anchor: "npm:^9.2.0"
     markdown-it-footnote: "npm:^4.0.0"
     sass: "npm:^1.101.0"
-    terser: "npm:^5.43.1"
+    terser: "npm:^5.51.3"
   languageName: unknown
   linkType: soft
 
@@ -1810,9 +1810,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"terser@npm:^5.43.1":
-  version: 5.48.0
-  resolution: "terser@npm:5.48.0"
+"terser@npm:^5.51.3":
+  version: 5.51.3
+  resolution: "terser@npm:5.51.3"
   dependencies:
     "@jridgewell/source-map": "npm:^0.3.3"
     acorn: "npm:^8.15.0"
@@ -1820,7 +1820,7 @@ __metadata:
     source-map-support: "npm:~0.5.20"
   bin:
     terser: bin/terser
-  checksum: 10/dfbb121823b703bed2f36b7464e2ee5c7a9147fcebdb0c40e372318796b9a13e34b0610fd8af983e4d849a5b060262e08e2601d16032849086afa831fbf7f690
+  checksum: 10/29ed7f30aecb7cd37ed339e1552f276e999044939952853d2b932bd16f3151480739c0770aec643c389b12d77f153bb207e5ea799c62ac0db6c7208eed2cfb39
   languageName: node
   linkType: hard
 
